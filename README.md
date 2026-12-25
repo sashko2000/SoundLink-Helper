@@ -229,3 +229,7 @@ installer/                        — the MSI installer (WiX)
 ## License
 
 [MIT](LICENSE).
+
+## Support the project
+
+If you find the app useful, you can [buy the author a coffee ☕](https://buymeacoffee.com/sashko2000).
