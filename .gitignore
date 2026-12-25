@@ -1,0 +1,14 @@
+bin/
+obj/
+publish/
+.vs/
+.idea/
+*.user
+
+*.zip
+
+# Files Claude saved from the chat
+Claude outputs/
+
+# Windows Installer logs from local tests
+*.log

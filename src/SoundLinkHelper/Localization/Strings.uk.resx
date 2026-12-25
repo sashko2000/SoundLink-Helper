@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TraySelectDeviceTitle" xml:space="preserve">
+    <value>Оберіть пристрій</value>
+  </data>
+  <data name="TraySelectDeviceText" xml:space="preserve">
+    <value>Відкрийте «Налаштування» в меню значка в треї та позначте пристрій.</value>
+  </data>
+  <data name="TrayNoDevices" xml:space="preserve">
+    <value>Немає вибраних пристроїв</value>
+  </data>
+  <data name="TrayConnecting" xml:space="preserve">
+    <value>Підключення «{0}»…</value>
+  </data>
+  <data name="TrayReconnect" xml:space="preserve">
+    <value>Перепідключити «{0}»</value>
+  </data>
+  <data name="TrayConnectNotFound" xml:space="preserve">
+    <value>Підключити «{0}» (не знайдено)</value>
+  </data>
+  <data name="TrayConnect" xml:space="preserve">
+    <value>Підключити «{0}»</value>
+  </data>
+  <data name="TrayReconnectTooltip" xml:space="preserve">
+    <value>Пристрій підключено до цього комп’ютера. Натисніть, щоб відключити й підключити знову.</value>
+  </data>
+  <data name="TrayItemBattery" xml:space="preserve">
+    <value>{0} — заряд {1}%</value>
+  </data>
+  <data name="LowBatteryTitle" xml:space="preserve">
+    <value>Низький заряд</value>
+  </data>
+  <data name="LowBatteryText" xml:space="preserve">
+    <value>«{0}»: залишилося {1}%. Час зарядити.</value>
+  </data>
+  <data name="SettingsLowBattery" xml:space="preserve">
+    <value>Попереджати про низький заряд, % (0 — вимк.):</value>
+  </data>
+  <data name="TrayConnectTooltip" xml:space="preserve">
+    <value>Підключити пристрій до цього комп’ютера</value>
+  </data>
+  <data name="TraySettings" xml:space="preserve">
+    <value>Налаштування…</value>
+  </data>
+  <data name="TrayOpenLog" xml:space="preserve">
+    <value>Відкрити журнал</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Вихід</value>
+  </data>
+  <data name="TrayTooltipBusy" xml:space="preserve">
+    <value>{0} — підключення…</value>
+  </data>
+  <data name="NotifyDone" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="NotifyFailed" xml:space="preserve">
+    <value>Не вдалося підключити</value>
+  </data>
+  <data name="NotifyError" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="NotifySaveFailed" xml:space="preserve">
+    <value>Не вдалося зберегти налаштування: {0}</value>
+  </data>
+  <data name="KindKeyboardMouse" xml:space="preserve">
+    <value>Клавіатура + миша</value>
+  </data>
+  <data name="KindKeyboard" xml:space="preserve">
+    <value>Клавіатура</value>
+  </data>
+  <data name="KindMouse" xml:space="preserve">
+    <value>Миша</value>
+  </data>
+  <data name="KindPeripheral" xml:space="preserve">
+    <value>Периферія</value>
+  </data>
+  <data name="KindKeyboardBle" xml:space="preserve">
+    <value>Клавіатура (BLE)</value>
+  </data>
+  <data name="KindBleDevice" xml:space="preserve">
+    <value>BLE-пристрій</value>
+  </data>
+  <data name="KindAudio" xml:space="preserve">
+    <value>Аудіо (колонка/навушники)</value>
+  </data>
+  <data name="KindComputer" xml:space="preserve">
+    <value>Комп’ютер</value>
+  </data>
+  <data name="KindPhone" xml:space="preserve">
+    <value>Телефон</value>
+  </data>
+  <data name="KindImaging" xml:space="preserve">
+    <value>Принтер/камера</value>
+  </data>
+  <data name="KindWearable" xml:space="preserve">
+    <value>Носимий пристрій</value>
+  </data>
+  <data name="KindHealth" xml:space="preserve">
+    <value>Здоров’я</value>
+  </data>
+  <data name="KindToy" xml:space="preserve">
+    <value>Іграшка</value>
+  </data>
+  <data name="KindAccessPoint" xml:space="preserve">
+    <value>Точка доступу</value>
+  </data>
+  <data name="KindOther" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="ResultNotFound" xml:space="preserve">
+    <value>«{0}» не знайдено серед спарених пристроїв.</value>
+  </data>
+  <data name="ResultAccessDenied" xml:space="preserve">
+    <value>Windows не дозволила перевстановити сервіси пристрою без прав адміністратора. Виберіть у меню «Перезапустити від імені адміністратора».</value>
+  </data>
+  <data name="ResultNoRadio" xml:space="preserve">
+    <value>Bluetooth-адаптер не знайдено або вимкнено.</value>
+  </data>
+  <data name="ResultApiError" xml:space="preserve">
+    <value>Помилка Bluetooth API: {0}.</value>
+  </data>
+  <data name="ResultBleAlreadyConnected" xml:space="preserve">
+    <value>«{0}» (BLE) вже підключено. Примусове перепідключення BLE Windows не підтримує.</value>
+  </data>
+  <data name="ResultConnected" xml:space="preserve">
+    <value>«{0}» підключено до цього комп’ютера.</value>
+  </data>
+  <data name="ResultReconnected" xml:space="preserve">
+    <value>«{0}» перепідключено.</value>
+  </data>
+  <data name="ResultNotConnected" xml:space="preserve">
+    <value>«{0}» не відповідає. Переконайтеся, що пристрій увімкнено і він поруч. Деякі пристрої приймають вхідне підключення лише на активному каналі.</value>
+  </data>
+  <data name="SettingsTitle" xml:space="preserve">
+    <value>SoundLink Helper — налаштування</value>
+  </data>
+  <data name="SettingsHint" xml:space="preserve">
+    <value>Позначте пристрої (колонки, навушники, гарнітури…), які потрібно показувати в меню трея. Клік по пункту підключає пристрій, а якщо він уже підключений — відключає й підключає знову. Пристрій має бути заздалегідь спарений з цим комп’ютером.</value>
+  </data>
+  <data name="ColumnDevice" xml:space="preserve">
+    <value>Пристрій</value>
+  </data>
+  <data name="ColumnAddress" xml:space="preserve">
+    <value>Адреса</value>
+  </data>
+  <data name="ColumnType" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="ColumnStatus" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="SettingsRefresh" xml:space="preserve">
+    <value>Оновити список</value>
+  </data>
+  <data name="SettingsSearching" xml:space="preserve">
+    <value>Пошук спарених пристроїв…</value>
+  </data>
+  <data name="SettingsNoneFound" xml:space="preserve">
+    <value>Спарених пристроїв не знайдено. Виконайте спарювання в параметрах Windows.</value>
+  </data>
+  <data name="SettingsFoundCount" xml:space="preserve">
+    <value>Знайдено пристроїв: {0}. Виділіть пристрій, щоб налаштувати сервіси.</value>
+  </data>
+  <data name="SettingsError" xml:space="preserve">
+    <value>Помилка: {0}</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Підключено</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Не підключено</value>
+  </data>
+  <data name="StatusNotFound" xml:space="preserve">
+    <value>Не знайдено</value>
+  </data>
+  <data name="ServicesGroup" xml:space="preserve">
+    <value>Сервіси для перепідключення</value>
+  </data>
+  <data name="ServicesGroupFor" xml:space="preserve">
+    <value>Сервіси для перепідключення: {0}</value>
+  </data>
+  <data name="ServicesGroupBle" xml:space="preserve">
+    <value>Сервіси для перепідключення: {0} — не застосовується до BLE</value>
+  </data>
+  <data name="ServicesGroupLoading" xml:space="preserve">
+    <value>Сервіси для перепідключення: {0} — завантаження…</value>
+  </data>
+  <data name="ServicesGroupNotFound" xml:space="preserve">
+    <value>Сервіси для перепідключення: {0} — пристрій не знайдено</value>
+  </data>
+  <data name="ServicesAuto" xml:space="preserve">
+    <value>Автоматично (клавіатура/миша — HID, колонка/навушники — усі аудіопрофілі)</value>
+  </data>
+  <data name="ServicesNote" xml:space="preserve">
+    <value>Кожен сервіс перепідключається ≈ 3 с. У колонки або гарнітури перепідключаються всі аудіопрофілі: мікрофон (Hands-Free) часто повертається лише після повного перепідключення. Після перепідключення програма перевіряє, що мікрофон з’явився.</value>
+  </data>
+  <data name="ServiceVendor" xml:space="preserve">
+    <value>{0} (службовий)</value>
+  </data>
+  <data name="ServiceHintHid" xml:space="preserve">
+    <value>клавіатура/миша</value>
+  </data>
+  <data name="ServiceHintAudio" xml:space="preserve">
+    <value>звук</value>
+  </data>
+  <data name="ServiceHintMicrophone" xml:space="preserve">
+    <value>мікрофон</value>
+  </data>
+  <data name="ServiceHintControls" xml:space="preserve">
+    <value>керування</value>
+  </data>
+  <data name="SettingsTimeout" xml:space="preserve">
+    <value>Тайм-аут підключення, с:</value>
+  </data>
+  <data name="SettingsNotifications" xml:space="preserve">
+    <value>Показувати сповіщення про успішне підключення</value>
+  </data>
+  <data name="SettingsAutoStart" xml:space="preserve">
+    <value>Запускати разом із Windows</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>скасовано</value>
+  </data>
+  <data name="SettingsLanguage" xml:space="preserve">
+    <value>Мова:</value>
+  </data>
+  <data name="SettingsLanguageSystem" xml:space="preserve">
+    <value>Як у системі</value>
+  </data>
+  <data name="SettingsSave" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="SettingsCancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="SettingsAutoStartFailed" xml:space="preserve">
+    <value>Не вдалося змінити параметри запуску: {0}</value>
+  </data>
+  <data name="TrayOpenServiceLog" xml:space="preserve">
+    <value>Відкрити лог служби</value>
+  </data>
+  <data name="ServiceGroup" xml:space="preserve">
+    <value>Фонова служба</value>
+  </data>
+  <data name="ServiceInfo" xml:space="preserve">
+    <value>Служба Windows перепідключає пристрої та перезапускає звук Windows для програми, яка працює без прав адміністратора: без служби кожна така дія запитує підтвердження адміністратора, і мікрофон не відновлюється автоматично. Встановлюється в Program Files (одне підтвердження адміністратора).</value>
+  </data>
+  <data name="ServiceInstall" xml:space="preserve">
+    <value>Встановити службу</value>
+  </data>
+  <data name="ServiceUpdate" xml:space="preserve">
+    <value>Оновити службу</value>
+  </data>
+  <data name="ServiceReinstall" xml:space="preserve">
+    <value>Перевстановити</value>
+  </data>
+  <data name="ServiceRemove" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="ServiceNotInstalled" xml:space="preserve">
+    <value>Не встановлена</value>
+  </data>
+  <data name="ServiceRunning" xml:space="preserve">
+    <value>Працює, версія {0}</value>
+  </data>
+  <data name="ServiceRunningOutdated" xml:space="preserve">
+    <value>Працює стара версія ({0}): оновіть її</value>
+  </data>
+  <data name="ServiceStarting" xml:space="preserve">
+    <value>Запускається…</value>
+  </data>
+  <data name="ServiceStopped" xml:space="preserve">
+    <value>Встановлена, але не працює</value>
+  </data>
+  <data name="ServiceInstalling" xml:space="preserve">
+    <value>Встановлюється…</value>
+  </data>
+  <data name="ServiceFailed" xml:space="preserve">
+    <value>Помилка: {0}</value>
+  </data>
+  <data name="ServiceHintDeviceInfo" xml:space="preserve">
+    <value>ідентифікація пристрою</value>
+  </data>
+  <data name="ResultNoMicrophone" xml:space="preserve">
+    <value>«{0}» підключено, але мікрофон не повернувся. Вимкніть і ввімкніть пристрій, потім спробуйте ще раз.</value>
+  </data>
+  <data name="TrayRestartAudio" xml:space="preserve">
+    <value>Перезапустити звук Windows</value>
+  </data>
+  <data name="TrayRestartingAudio" xml:space="preserve">
+    <value>Перезапуск звуку Windows…</value>
+  </data>
+  <data name="TrayRestartAudioTooltip" xml:space="preserve">
+    <value>Якщо зник звук або мікрофон: перезапускає служби звуку Windows і Bluetooth-звук звукового процесора (Intel Smart Sound), потім перепідключає вибрані колонки та гарнітури.</value>
+  </data>
+  <data name="AudioRestarted" xml:space="preserve">
+    <value>Звук Windows перезапущено.</value>
+  </data>
+  <data name="AudioRestartedReconnecting" xml:space="preserve">
+    <value>Звук Windows перезапущено. Перепідключаю колонки та гарнітури…</value>
+  </data>
+  <data name="AudioRestartFailed" xml:space="preserve">
+    <value>Не вдалося перезапустити звук Windows: {0}</value>
+  </data>
+  <data name="TabDevices" xml:space="preserve">
+    <value>Пристрої</value>
+  </data>
+  <data name="TabGeneral" xml:space="preserve">
+    <value>Загальні</value>
+  </data>
+  <data name="SettingsWatchMicrophone" xml:space="preserve">
+    <value>Сповіщати, коли Bluetooth-колонка або гарнітура втрачає мікрофон</value>
+  </data>
+  <data name="SettingsRestoreMicrophone" xml:space="preserve">
+    <value>Відновлювати мікрофон автоматично</value>
+  </data>
+  <data name="SettingsRestoreMicrophoneNote" xml:space="preserve">
+    <value>Перезапускає звук Windows: звук в усіх застосунках переривається на кілька секунд, зокрема під час дзвінка. Потрібна фонова служба; без неї буде показано сповіщення.</value>
+  </data>
+  <data name="MicrophoneLostTitle" xml:space="preserve">
+    <value>Зник мікрофон</value>
+  </data>
+  <data name="MicrophoneLostText" xml:space="preserve">
+    <value>«{0}» підключено без мікрофона. Натисніть тут або виберіть «Повернути мікрофон» у меню значка, щоб відновити його (звук перерветься на кілька секунд).</value>
+  </data>
+  <data name="SettingsCheckUpdates" xml:space="preserve">
+    <value>Перевіряти оновлення раз на день (встановлюються лише за вашим клацанням)</value>
+  </data>
+  <data name="TrayCheckUpdates" xml:space="preserve">
+    <value>Перевірити оновлення</value>
+  </data>
+  <data name="TrayInstallUpdate" xml:space="preserve">
+    <value>Встановити версію {0}</value>
+  </data>
+  <data name="TrayDownloadUpdate" xml:space="preserve">
+    <value>Завантажити версію {0}</value>
+  </data>
+  <data name="TrayUpdating" xml:space="preserve">
+    <value>Оновлення до версії {0}…</value>
+  </data>
+  <data name="UpdateTitle" xml:space="preserve">
+    <value>Оновлення SoundLinkHelper</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Доступна версія {0}. Клацніть, щоб встановити (Windows попросить права адміністратора).</value>
+  </data>
+  <data name="UpdateAvailablePortable" xml:space="preserve">
+    <value>Доступна версія {0}. Клацніть, щоб відкрити сторінку завантаження.</value>
+  </data>
+  <data name="UpdateNone" xml:space="preserve">
+    <value>У вас остання версія ({0}).</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>Оновлення не встановлено: {0}</value>
+  </data>
+  <data name="AudioRestartDuringCall" xml:space="preserve">
+    <value>{0} зараз користується мікрофоном — імовірно, триває дзвінок.
+
+Перезапуск звуку Windows перерве звук у всіх застосунках на кілька секунд, зокрема в дзвінку. Перезапустити зараз?</value>
+  </data>
+  <data name="MicrophoneLostFixing" xml:space="preserve">
+    <value>«{0}» втратило мікрофон. Перезапускаю звук Windows, щоб його повернути…</value>
+  </data>
+  <data name="TrayRestoreMicrophone" xml:space="preserve">
+    <value>Повернути мікрофон «{0}»</value>
+  </data>
+  <data name="TrayTroubleshooting" xml:space="preserve">
+    <value>Діагностика</value>
+  </data>
+</root>

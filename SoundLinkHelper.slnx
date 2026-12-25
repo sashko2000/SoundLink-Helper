@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SoundLinkHelper/SoundLinkHelper.csproj" />
+  </Folder>
+  <Folder Name="/installer/">
+    <!-- As files, not as a project: Visual Studio shows the WiX project as "incompatible" even with the HeatWave
+         extension, and the installer is built from the command line anyway (see the comment in the project file). -->
+    <File Path="installer/SoundLinkHelper.Installer.wixproj" />
+    <File Path="installer/Package.wxs" />
+  </Folder>
+</Solution>

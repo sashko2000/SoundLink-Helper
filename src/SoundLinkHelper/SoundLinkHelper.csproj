@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- The Windows SDK version is required for the Windows.Devices.Bluetooth WinRT APIs -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <!-- Fixed-size buffer in the Bluetooth pairing response structure. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <RootNamespace>SoundLinkHelper</RootNamespace>
+    <AssemblyName>SoundLinkHelper</AssemblyName>
+    <Product>SoundLink Helper</Product>
+    <Version>1.0.0</Version>
+    <!-- File properties (Details tab): an exe without them looks anonymous to people and to antivirus heuristics. -->
+    <AssemblyTitle>SoundLink Helper</AssemblyTitle>
+    <Description>Bluetooth speakers and headsets on Windows: reconnect them and keep their microphone working</Description>
+    <Company>Oleksandr Postoliuk</Company>
+    <Authors>Oleksandr Postoliuk</Authors>
+    <Copyright>Copyright © 2026 Oleksandr Postoliuk. MIT License.</Copyright>
+    <RepositoryUrl>https://github.com/sashko2000/SoundLink-Helper</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/sashko2000/SoundLink-Helper</PackageProjectUrl>
+    <NeutralLanguage>en</NeutralLanguage>
+    <!-- Ship only the translated UI languages (skips framework satellite assemblies for other cultures). -->
+    <SatelliteResourceLanguages>en;ru;uk</SatelliteResourceLanguages>
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- The icon of the exe: Start menu shortcut, Explorer, the list of installed apps. (The tray icon is drawn at runtime.) -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+  </PropertyGroup>
+
+</Project>

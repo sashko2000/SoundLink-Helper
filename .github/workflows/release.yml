@@ -1,0 +1,55 @@
+# Builds the app and publishes a GitHub release when a version tag is pushed:
+#   git tag v1.0.0
+#   git push origin v1.0.0
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write # create the release and upload the archive
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      TAG: ${{ github.ref_name }} # passed via env, not inlined into scripts
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      # A plain folder, not a single self-extracting exe: single-file bundles of unsigned apps are a common
+      # false positive of antivirus machine-learning models (the bundle hides the managed code from static analysis).
+      - name: Publish (self-contained folder)
+        shell: pwsh
+        run: |
+          $version = $env:TAG.TrimStart('v')
+          dotnet publish src/SoundLinkHelper -c Release -r win-x64 --self-contained true `
+            -p:PublishSingleFile=false -p:DebugType=none -p:Version=$version -o publish/SoundLinkHelper
+          Compress-Archive -Path publish/SoundLinkHelper -DestinationPath "SoundLinkHelper-$version-win-x64.zip"
+
+      # The installer: the same folder as an MSI (installs to Program Files, sets up the service, upgrades in place).
+      - name: Build the installer (MSI)
+        continue-on-error: true # a broken installer build must not hold back the archive
+        shell: pwsh
+        run: |
+          $version = $env:TAG.TrimStart('v')
+          $appDir = Join-Path $PWD 'publish\SoundLinkHelper'
+          dotnet build installer/SoundLinkHelper.Installer.wixproj -c Release "-p:Version=$version" "-p:AppDir=$appDir"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $msi = Get-ChildItem installer/bin -Recurse -Filter *.msi | Select-Object -First 1
+          if (-not $msi) { throw 'The installer was not built.' }
+          Copy-Item $msi.FullName "SoundLinkHelper-$version-win-x64.msi"
+
+      - name: Create release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = $env:TAG.TrimStart('v')
+          $assets = @("SoundLinkHelper-$version-win-x64.msi", "SoundLinkHelper-$version-win-x64.zip") | Where-Object { Test-Path $_ }
+          gh release create $env:TAG @assets --title "SoundLink Helper $version" --generate-notes
